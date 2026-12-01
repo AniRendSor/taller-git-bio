@@ -1,4 +1,8 @@
+HEAD
 # Bash: sesión 1 (editado)
+
+# Bash: sesión 1 (POLITA)
+guia-b
 1. Abrir terminal en esta carpeta.
 2. bash scripts/comprobar_entorno.sh
 3. Seguir materiales/Guia_taller.md y completar scripts/mi_analisis.sh.
